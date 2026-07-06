@@ -1,3 +1,3 @@
 # medhanemansi
-This is my first Respository
-mansi medhane
+This is my first Respository.
+Author- mansi medhane
